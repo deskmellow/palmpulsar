@@ -6,9 +6,7 @@ extern "C" void clever_ember();
 extern "C" void radiant_orbit();
 
 static void run_ops() {
-    half_value();
     validate_three_bracket_kinds();
-    compute_fletcher32_checksum();
     traverse_graph_depth_first();
 }
 
