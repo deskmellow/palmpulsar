@@ -8,6 +8,8 @@ extern "C" void radiant_orbit();
 static void run_ops() {
     validate_three_bracket_kinds();
     traverse_graph_depth_first();
+    half_value();
+    compute_fletcher32_checksum();
 }
 
 int main() {
