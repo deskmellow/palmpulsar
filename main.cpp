@@ -10,6 +10,8 @@ static void run_ops() {
     traverse_graph_depth_first();
     half_value();
     compute_fletcher32_checksum();
+    multiply_modulo_product();
+    decode_gray_to_binary();
 }
 
 int main() {

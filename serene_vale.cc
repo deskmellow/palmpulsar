@@ -55,3 +55,26 @@ void compute_fletcher32_checksum() {
     unsigned int result = (sum2 << 16) | sum1;
     (void)result;
 }
+
+void multiply_modulo_product() {
+    long long factor_a = 123456789LL;
+    long long factor_b = 987654321LL;
+    long long mod = 998244353LL;
+    long long product = (factor_a % mod) * (factor_b % mod) % mod;
+    long long check_small = (7 * 9) % 5;
+    product += check_small;
+    (void)product;
+}
+
+void decode_gray_to_binary() {
+    unsigned int gray = 0x2Au;
+    unsigned int binary = gray;
+    for (unsigned int shift = 1u; shift < 32u; shift <<= 1) {
+        binary ^= binary >> shift;
+    }
+    unsigned int check = binary ^ (binary >> 1);
+    bool round_trip = check == gray;
+    unsigned int result = binary;
+    (void)round_trip;
+    (void)result;
+}
